@@ -1,0 +1,22 @@
+# كتالوج ملفات القنوات — id|processor|title|sats|date|filename|size
+dk_nile|sunplus|صن بلص داكي — نايل سات عربي مترتب|nilesat|17/12/2026|DK_Normal.bin|96952
+dk_multi|sunplus|صن بلص داكي — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|05/12/2026|DK_Multi_Arabic.bin|479976
+dk_nile_islamic|sunplus|صن بلص داكي — نايل سات عربي إسلامي|nilesat|26/11/2026|DK_Nile_Islamic.bin|95400
+golden_menu|sunplus|صن بلص — المنيو الذهبي نايل سات عربي|nilesat|17/12/2026|GoldenMenu_V1.bin|91420
+omega_pub1|sunplus|أوميجا كلاسيك وباور ستار — نايل سات عربي|nilesat|17/12/2026|PUB_V1.bin|92560
+royal_pub2|sunplus|رويال 999 وستار نت X5 والأشباه — نايل سات عربي|nilesat|17/12/2026|PUB_V2.bin|91412
+vanilla_v1|sunplus|فانيلا V1 — نايل سات عربي|nilesat|17/12/2026|HSP_V1.bin|92564
+vanilla_v2|sunplus|فانيلا V2 — نايل سات عربي|nilesat|17/12/2026|HSP_V2.bin|96664
+combo_4m|sunplus|كومبو 4 ميجا — نايل سات عربي|nilesat|17/12/2026|DK_Combo4M.bin|115268
+combo_8m|sunplus|كومبو 8 ميجا — نايل سات عربي|nilesat|17/12/2026|DK_Combo8M.bin|119368
+multistream_v1|sunplus|مالتي ستريم إصدار 1 — نايل سات عربي|nilesat|17/12/2026|DK_V1.bin|101052
+multistream_v2|sunplus|مالتي ستريم إصدار 2 — نايل سات عربي|nilesat|17/12/2026|DK_V2.bin|105152
+multistream_v3|sunplus|مالتي ستريم إصدار 3 — نايل سات عربي|nilesat|17/12/2026|DK_V3.bin|109252
+gray_702|sunplus|90% عربي إصدار 702 — نايل سات|nilesat|17/12/2026|GrayMenu_V1.bin|92564
+redline_128|sunplus|ريد لاين 128 + H6 Mini — نايل سات عربي|nilesat|17/12/2026|RedLine_128.bin|108096
+redline_256|sunplus|ريد لاين 256 — نايل سات عربي|nilesat|17/12/2026|RedLine_256.bin|108096
+gx6605_new|gx6605|GX6605 حديث أعلى من 211 — نايل سات عربي|nilesat|17/12/2026|GX6605_HD_DatabaseV66.05.sdx|23617
+gx_senator4040|gx6605|سيناتور 4040 GX6605 — نايل سات عربي|nilesat|17/12/2026|Senator_GX6605.sdx|24113
+gx_qmax_old|gx6605|كيوماكس GX قديم — نايل سات عربي|nilesat|17/12/2026|GX_OLD_DatabaseV66.05.sdx|20685
+gx_qmax_h7|gx6605|كيوماكس H7 GX — نايل سات عربي|nilesat|17/12/2026|GX_H7_DatabaseV1.00.sdx|23918
+gx_qmax_h10|gx6605|كيوماكس H10 GX6605 — نايل سات عربي|nilesat|17/12/2026|GX6605H10_DatabaseV66.05.sdx|24113
