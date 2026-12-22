@@ -1,20 +1,37 @@
 # كتالوج ملفات القنوات — id|processor|title|sats|date|filename|size
-dk_nile|sunplus|صن بلص داكي — نايل سات عربي مترتب|nilesat|17/12/2026|DK_Normal.bin|96952
-dk_multi|sunplus|صن بلص داكي — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|05/12/2026|DK_Multi_Arabic.bin|479976
+# آخر تحديث للقوائم: 22/12/2026 — ملفات صن بلص 19/12/2026، GX 17/12/2026
+dk_nile|sunplus|صن بلص داكي — نايل سات عربي مترتب|nilesat|19/12/2026|DK_Normal.bin|84308
+dk_multi|sunplus|صن بلص داكي — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|DK_Multi_Arabic.bin|479148
+golden_menu|sunplus|صن بلص — المنيو الذهبي T نايل سات عربي|nilesat|19/12/2026|GoldenMenu_T.bin|77980
+golden_menu_g|sunplus|صن بلص — المنيو الذهبي G نايل سات عربي|nilesat|19/12/2026|GoldenMenu_G.bin|77980
+omega_pub1|sunplus|أوميجا كلاسيك وباور ستار — نايل سات عربي|nilesat|19/12/2026|Omega_BlueMenu_V2.bin|78416
+royal_pub2|sunplus|رويال 999 وستار نت X5 والأشباه — نايل سات عربي|nilesat|19/12/2026|Royal999_X5.bin|80732
+vanilla_v1|sunplus|فانيلا V1 — نايل سات عربي|nilesat|19/12/2026|Vanilla_V1_Nile.bin|80292
+vanilla_v1_multi|sunplus|فانيلا V1 — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Vanilla_V1_Multi.bin|456624
+vanilla_v2|sunplus|فانيلا V2 — نايل سات عربي|nilesat|19/12/2026|Vanilla_V2_Nile.bin|83728
+vanilla_v2_multi|sunplus|فانيلا V2 — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Vanilla_V2_Multi.bin|476044
+vanilla_v3|sunplus|فانيلا V3 2517 — نايل سات عربي|nilesat|19/12/2026|Vanilla_V3_Nile.bin|84308
+vanilla_v3_multi|sunplus|فانيلا V3 2517 — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Vanilla_V3_Multi.bin|479516
+vanilla_combo|sunplus|فانيلا كومبو HSP07L — نايل سات عربي|nilesat|19/12/2026|Vanilla_Combo_Nile.bin|101520
+vanilla_combo_multi|sunplus|فانيلا كومبو HSP07L — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Vanilla_Combo_Multi.bin|576476
+combo_4m|sunplus|كومبو 4 ميجا — نايل سات عربي|nilesat|19/12/2026|Combo_4M_Nile.bin|89148
+combo_4m_multi|sunplus|كومبو 4 ميجا — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Combo_4M_Multi.bin|475860
+combo_8m|sunplus|كومبو 8 ميجا — نايل سات عربي|nilesat|19/12/2026|Combo_8M_Nile.bin|92140
+combo_8m_multi|sunplus|كومبو 8 ميجا — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Combo_8M_Multi.bin|491804
+combo_16m|sunplus|فانيلا كومبو 16 ميجا — نايل سات عربي|nilesat|19/12/2026|Combo_16M_Nile.bin|95132
+combo_16m_multi|sunplus|فانيلا كومبو 16 ميجا — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Combo_16M_Multi.bin|507748
+multistream_v1|sunplus|مالتي ستريم إصدار 1 — نايل سات عربي|nilesat|19/12/2026|Multistream1_Nile.bin|87744
+multistream_v1_multi|sunplus|مالتي ستريم إصدار 1 — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Multistream1_Multi.bin|498936
+multistream_v2|sunplus|مالتي ستريم إصدار 2 — نايل سات عربي|nilesat|19/12/2026|Multistream2_Nile.bin|91180
+multistream_v2_multi|sunplus|مالتي ستريم إصدار 2 — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Multistream2_Multi.bin|518356
+multistream_v3|sunplus|مالتي ستريم إصدار 3 — نايل سات عربي|nilesat|19/12/2026|Multistream3_Nile.bin|94616
+multistream_v3_multi|sunplus|مالتي ستريم إصدار 3 — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Multistream3_Multi.bin|537776
+multistream_v4|sunplus|مالتي ستريم إصدار 4 — نايل سات عربي|nilesat|19/12/2026|Multistream4_Nile.bin|108360
+multistream_v4_multi|sunplus|مالتي ستريم إصدار 4 — متحرك عربي (عدة أقمار)|nilesat,arabsat,hotbird,amos,astra19,eutelsat16,hellas39,turksat42|19/12/2026|Multistream4_Multi.bin|615456
+gray_702|sunplus|90% عربي إصدار 702 — نايل سات|nilesat|19/12/2026|Gray702_Nile.bin|80292
+redline_128|sunplus|ريد لاين 128 + H6 Mini — نايل سات عربي|nilesat|19/12/2026|RedLine_128.bin|92292
+redline_256|sunplus|ريد لاين 256 — نايل سات عربي|nilesat|19/12/2026|RedLine_256.bin|92292
 dk_nile_islamic|sunplus|صن بلص داكي — نايل سات عربي إسلامي|nilesat|26/11/2026|DK_Nile_Islamic.bin|95400
-golden_menu|sunplus|صن بلص — المنيو الذهبي نايل سات عربي|nilesat|17/12/2026|GoldenMenu_V1.bin|91420
-omega_pub1|sunplus|أوميجا كلاسيك وباور ستار — نايل سات عربي|nilesat|17/12/2026|PUB_V1.bin|92560
-royal_pub2|sunplus|رويال 999 وستار نت X5 والأشباه — نايل سات عربي|nilesat|17/12/2026|PUB_V2.bin|91412
-vanilla_v1|sunplus|فانيلا V1 — نايل سات عربي|nilesat|17/12/2026|HSP_V1.bin|92564
-vanilla_v2|sunplus|فانيلا V2 — نايل سات عربي|nilesat|17/12/2026|HSP_V2.bin|96664
-combo_4m|sunplus|كومبو 4 ميجا — نايل سات عربي|nilesat|17/12/2026|DK_Combo4M.bin|115268
-combo_8m|sunplus|كومبو 8 ميجا — نايل سات عربي|nilesat|17/12/2026|DK_Combo8M.bin|119368
-multistream_v1|sunplus|مالتي ستريم إصدار 1 — نايل سات عربي|nilesat|17/12/2026|DK_V1.bin|101052
-multistream_v2|sunplus|مالتي ستريم إصدار 2 — نايل سات عربي|nilesat|17/12/2026|DK_V2.bin|105152
-multistream_v3|sunplus|مالتي ستريم إصدار 3 — نايل سات عربي|nilesat|17/12/2026|DK_V3.bin|109252
-gray_702|sunplus|90% عربي إصدار 702 — نايل سات|nilesat|17/12/2026|GrayMenu_V1.bin|92564
-redline_128|sunplus|ريد لاين 128 + H6 Mini — نايل سات عربي|nilesat|17/12/2026|RedLine_128.bin|108096
-redline_256|sunplus|ريد لاين 256 — نايل سات عربي|nilesat|17/12/2026|RedLine_256.bin|108096
 gx6605_new|gx6605|GX6605 حديث أعلى من 211 — نايل سات عربي|nilesat|17/12/2026|GX6605_HD_DatabaseV66.05.sdx|23617
 gx_senator4040|gx6605|سيناتور 4040 GX6605 — نايل سات عربي|nilesat|17/12/2026|Senator_GX6605.sdx|24113
 gx_qmax_old|gx6605|كيوماكس GX قديم — نايل سات عربي|nilesat|17/12/2026|GX_OLD_DatabaseV66.05.sdx|20685
